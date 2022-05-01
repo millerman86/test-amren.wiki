@@ -1,0 +1,1 @@
+[[here|Installation#alternative-methods]]
